@@ -1,0 +1,1892 @@
+[
+  {
+    "id": 180,
+    "name": "1. FC Heidenheim",
+    "code": "HEI",
+    "country": "Germany",
+    "league": "Bundesliga (Germany)",
+    "league_id": 78,
+    "venue": "Voith-Arena",
+    "capacity": 15000
+  },
+  {
+    "id": 167,
+    "name": "1899 Hoffenheim",
+    "code": "HOF",
+    "country": "Germany",
+    "league": "Bundesliga (Germany)",
+    "league_id": 78,
+    "venue": "PreZero Arena",
+    "capacity": 30164
+  },
+  {
+    "id": 489,
+    "name": "AC Milan",
+    "code": "MIL",
+    "country": "Italy",
+    "league": "Serie A (Italy)",
+    "league_id": 135,
+    "venue": "Stadio Giuseppe Meazza",
+    "capacity": 80018
+  },
+  {
+    "id": 198,
+    "name": "ADO Den Haag",
+    "code": "HAA",
+    "country": "Netherlands",
+    "league": "Eredivisie (Netherlands)",
+    "league_id": 88,
+    "venue": "Bingoal Stadion",
+    "capacity": 15000
+  },
+  {
+    "id": 497,
+    "name": "AS Roma",
+    "code": "ROM",
+    "country": "Italy",
+    "league": "Serie A (Italy)",
+    "league_id": 135,
+    "venue": "Stadio Olimpico",
+    "capacity": 68530
+  },
+  {
+    "id": 21595,
+    "name": "AVS",
+    "code": "AVS",
+    "country": "Portugal",
+    "league": "Primeira Liga (Portugal)",
+    "league_id": 94,
+    "venue": "Estádio Clube Desportivo das Aves",
+    "capacity": 8560
+  },
+  {
+    "id": 201,
+    "name": "AZ Alkmaar",
+    "code": "ALK",
+    "country": "Netherlands",
+    "league": "Eredivisie (Netherlands)",
+    "league_id": 88,
+    "venue": "AFAS Stadion",
+    "capacity": 19500
+  },
+  {
+    "id": 402,
+    "name": "Aalborg",
+    "code": "AAL",
+    "country": "Denmark",
+    "league": "Superliga (Denmark)",
+    "league_id": 119,
+    "venue": "Aalborg Portland Park",
+    "capacity": 13797
+  },
+  {
+    "id": 406,
+    "name": "Aarhus",
+    "code": "AAR",
+    "country": "Denmark",
+    "league": "Superliga (Denmark)",
+    "league_id": 119,
+    "venue": "Ceres Park & Arena",
+    "capacity": 22175
+  },
+  {
+    "id": 3563,
+    "name": "Adana Demirspor",
+    "code": "ADA",
+    "country": "Turkey",
+    "league": "Süper Lig (Turkey)",
+    "league_id": 203,
+    "venue": "Yeni Adana Stadyumu",
+    "capacity": 33543
+  },
+  {
+    "id": 194,
+    "name": "Ajax",
+    "code": "AJA",
+    "country": "Netherlands",
+    "league": "Eredivisie (Netherlands)",
+    "league_id": 88,
+    "venue": "Johan Cruijff Arena",
+    "capacity": 55885
+  },
+  {
+    "id": 996,
+    "name": "Alanyaspor",
+    "code": "ALA",
+    "country": "Turkey",
+    "league": "Süper Lig (Turkey)",
+    "league_id": 203,
+    "venue": "GAIN Park Stadium",
+    "capacity": 15000
+  },
+  {
+    "id": 542,
+    "name": "Alaves",
+    "code": "ALA",
+    "country": "Spain",
+    "league": "La Liga (Spain)",
+    "league_id": 140,
+    "venue": "Estadio de Mendizorroza",
+    "capacity": 19840
+  },
+  {
+    "id": 419,
+    "name": "Almere City FC",
+    "code": "ALM",
+    "country": "Netherlands",
+    "league": "Eredivisie (Netherlands)",
+    "league_id": 88,
+    "venue": "Yanmar Stadion",
+    "capacity": 4501
+  },
+  {
+    "id": 554,
+    "name": "Anderlecht",
+    "code": "AND",
+    "country": "Belgium",
+    "league": "Pro League (Belgium)",
+    "league_id": 144,
+    "venue": "Lotto Park",
+    "capacity": 28063
+  },
+  {
+    "id": 77,
+    "name": "Angers",
+    "code": "ANG",
+    "country": "France",
+    "league": "Ligue 1 (France)",
+    "league_id": 61,
+    "venue": "Stade Raymond-Kopa",
+    "capacity": 19000
+  },
+  {
+    "id": 1005,
+    "name": "Antalyaspor",
+    "code": "ANT",
+    "country": "Turkey",
+    "league": "Süper Lig (Turkey)",
+    "league_id": 203,
+    "venue": "Corendon Airlines Park",
+    "capacity": 33032
+  },
+  {
+    "id": 740,
+    "name": "Antwerp",
+    "code": "ANT",
+    "country": "Belgium",
+    "league": "Pro League (Belgium)",
+    "league_id": 144,
+    "venue": "Bosuilstadion",
+    "capacity": 23057
+  },
+  {
+    "id": 240,
+    "name": "Arouca",
+    "code": "ARO",
+    "country": "Portugal",
+    "league": "Primeira Liga (Portugal)",
+    "league_id": 94,
+    "venue": "Estádio Municipal de Arouca",
+    "capacity": 7000
+  },
+  {
+    "id": 42,
+    "name": "Arsenal",
+    "code": "ARS",
+    "country": "England",
+    "league": "Premier League (England)",
+    "league_id": 39,
+    "venue": "Emirates Stadium",
+    "capacity": 60383
+  },
+  {
+    "id": 66,
+    "name": "Aston Villa",
+    "code": "AST",
+    "country": "England",
+    "league": "Premier League (England)",
+    "league_id": 39,
+    "venue": "Villa Park",
+    "capacity": 42824
+  },
+  {
+    "id": 499,
+    "name": "Atalanta",
+    "code": "ATA",
+    "country": "Italy",
+    "league": "Serie A (Italy)",
+    "league_id": 135,
+    "venue": "Gewiss Stadium",
+    "capacity": 21300
+  },
+  {
+    "id": 531,
+    "name": "Athletic Club",
+    "code": "BIL",
+    "country": "Spain",
+    "league": "La Liga (Spain)",
+    "league_id": 140,
+    "venue": "San Mamés Barria",
+    "capacity": 53289
+  },
+  {
+    "id": 530,
+    "name": "Atletico Madrid",
+    "code": "ATM",
+    "country": "Spain",
+    "league": "La Liga (Spain)",
+    "league_id": 140,
+    "venue": "Estádio Cívitas Metropolitano",
+    "capacity": 70460
+  },
+  {
+    "id": 108,
+    "name": "Auxerre",
+    "code": "AUX",
+    "country": "France",
+    "league": "Ligue 1 (France)",
+    "league_id": 61,
+    "venue": "Stade de l'Abbé Deschamps",
+    "capacity": 23467
+  },
+  {
+    "id": 529,
+    "name": "Barcelona",
+    "code": "BAR",
+    "country": "Spain",
+    "league": "La Liga (Spain)",
+    "league_id": 140,
+    "venue": "Camp Nou",
+    "capacity": 55926
+  },
+  {
+    "id": 168,
+    "name": "Bayer Leverkusen",
+    "code": "BAY",
+    "country": "Germany",
+    "league": "Bundesliga (Germany)",
+    "league_id": 78,
+    "venue": "BayArena",
+    "capacity": 30210
+  },
+  {
+    "id": 157,
+    "name": "Bayern München",
+    "code": "BAY",
+    "country": "Germany",
+    "league": "Bundesliga (Germany)",
+    "league_id": 78,
+    "venue": "Fußball Arena München",
+    "capacity": 75024
+  },
+  {
+    "id": 564,
+    "name": "Başakşehir",
+    "code": "IST",
+    "country": "Turkey",
+    "league": "Süper Lig (Turkey)",
+    "league_id": 203,
+    "venue": "Başakşehir Fatih Terim Stadyumu",
+    "capacity": 17319
+  },
+  {
+    "id": 263,
+    "name": "Beerschot VA",
+    "code": "BEE",
+    "country": "Belgium",
+    "league": "Pro League (Belgium)",
+    "league_id": 144,
+    "venue": "Olympisch Stadion",
+    "capacity": 13405
+  },
+  {
+    "id": 211,
+    "name": "Benfica",
+    "code": "BEN",
+    "country": "Portugal",
+    "league": "Primeira Liga (Portugal)",
+    "league_id": 94,
+    "venue": "Estádio do Sport Lisboa e Benfica (da Luz)",
+    "capacity": 65647
+  },
+  {
+    "id": 549,
+    "name": "Beşiktaş",
+    "code": "BES",
+    "country": "Turkey",
+    "league": "Süper Lig (Turkey)",
+    "league_id": 203,
+    "venue": "Tüpraş Stadyumu",
+    "capacity": 43500
+  },
+  {
+    "id": 222,
+    "name": "Boavista",
+    "code": "BOA",
+    "country": "Portugal",
+    "league": "Primeira Liga (Portugal)",
+    "league_id": 94,
+    "venue": "Estádio do Bessa Século XXI",
+    "capacity": 28263
+  },
+  {
+    "id": 3583,
+    "name": "Bodrum FK",
+    "code": "BOD",
+    "country": "Turkey",
+    "league": "Süper Lig (Turkey)",
+    "league_id": 203,
+    "venue": "Bodrum İlçe Stadı",
+    "capacity": 3000
+  },
+  {
+    "id": 500,
+    "name": "Bologna",
+    "code": "BOL",
+    "country": "Italy",
+    "league": "Serie A (Italy)",
+    "league_id": 135,
+    "venue": "Stadio Renato Dall'Ara",
+    "capacity": 39279
+  },
+  {
+    "id": 165,
+    "name": "Borussia Dortmund",
+    "code": "DOR",
+    "country": "Germany",
+    "league": "Bundesliga (Germany)",
+    "league_id": 78,
+    "venue": "BVB Stadion Dortmund",
+    "capacity": 81365
+  },
+  {
+    "id": 163,
+    "name": "Borussia Mönchengladbach",
+    "code": "MOE",
+    "country": "Germany",
+    "league": "Bundesliga (Germany)",
+    "league_id": 78,
+    "venue": "BORUSSIA-PARK",
+    "capacity": 54057
+  },
+  {
+    "id": 35,
+    "name": "Bournemouth",
+    "code": "BOU",
+    "country": "England",
+    "league": "Premier League (England)",
+    "league_id": 39,
+    "venue": "Vitality Stadium",
+    "capacity": 12000
+  },
+  {
+    "id": 55,
+    "name": "Brentford",
+    "code": "BRE",
+    "country": "England",
+    "league": "Premier League (England)",
+    "league_id": 39,
+    "venue": "Gtech Community Stadium",
+    "capacity": 17250
+  },
+  {
+    "id": 51,
+    "name": "Brighton",
+    "code": "BRI",
+    "country": "England",
+    "league": "Premier League (England)",
+    "league_id": 39,
+    "venue": "American Express Stadium",
+    "capacity": 31872
+  },
+  {
+    "id": 407,
+    "name": "Brondby",
+    "code": "BRO",
+    "country": "Denmark",
+    "league": "Superliga (Denmark)",
+    "league_id": 119,
+    "venue": "Brøndby Stadion",
+    "capacity": 29000
+  },
+  {
+    "id": 490,
+    "name": "Cagliari",
+    "code": "CAG",
+    "country": "Italy",
+    "league": "Serie A (Italy)",
+    "league_id": 135,
+    "venue": "Unipol Domus",
+    "capacity": 16416
+  },
+  {
+    "id": 420,
+    "name": "Cambuur",
+    "code": "CAM",
+    "country": "Netherlands",
+    "league": "Eredivisie (Netherlands)",
+    "league_id": 88,
+    "venue": "Cambuur Stadion",
+    "capacity": 11230
+  },
+  {
+    "id": 4716,
+    "name": "Casa Pia",
+    "code": "CAS",
+    "country": "Portugal",
+    "league": "Primeira Liga (Portugal)",
+    "league_id": 94,
+    "venue": "Estádio Nacional",
+    "capacity": 38000
+  },
+  {
+    "id": 538,
+    "name": "Celta Vigo",
+    "code": "CEL",
+    "country": "Spain",
+    "league": "La Liga (Spain)",
+    "league_id": 140,
+    "venue": "Abanca-Balaídos",
+    "capacity": 31800
+  },
+  {
+    "id": 741,
+    "name": "Cercle Brugge",
+    "code": "CER",
+    "country": "Belgium",
+    "league": "Pro League (Belgium)",
+    "league_id": 144,
+    "venue": "Jan Breydelstadion",
+    "capacity": 29062
+  },
+  {
+    "id": 736,
+    "name": "Charleroi",
+    "code": "CHA",
+    "country": "Belgium",
+    "league": "Pro League (Belgium)",
+    "league_id": 144,
+    "venue": "Stade du Pays de Charleroi",
+    "capacity": 18000
+  },
+  {
+    "id": 49,
+    "name": "Chelsea",
+    "code": "CHE",
+    "country": "England",
+    "league": "Premier League (England)",
+    "league_id": 39,
+    "venue": "Stamford Bridge",
+    "capacity": 41841
+  },
+  {
+    "id": 569,
+    "name": "Club Brugge KV",
+    "code": "CLU",
+    "country": "Belgium",
+    "league": "Pro League (Belgium)",
+    "league_id": 144,
+    "venue": "Jan Breydelstadion",
+    "capacity": 29062
+  },
+  {
+    "id": 895,
+    "name": "Como",
+    "code": "COM",
+    "country": "Italy",
+    "league": "Serie A (Italy)",
+    "league_id": 135,
+    "venue": "Stadio Giuseppe Sinigaglia",
+    "capacity": 13602
+  },
+  {
+    "id": 52,
+    "name": "Crystal Palace",
+    "code": "CRY",
+    "country": "England",
+    "league": "Premier League (England)",
+    "league_id": 39,
+    "venue": "Selhurst Park",
+    "capacity": 26309
+  },
+  {
+    "id": 199,
+    "name": "De Graafschap",
+    "code": "GRA",
+    "country": "Netherlands",
+    "league": "Eredivisie (Netherlands)",
+    "league_id": 88,
+    "venue": "Stadion De Vijverberg",
+    "capacity": 12600
+  },
+  {
+    "id": 421,
+    "name": "Den Bosch",
+    "code": "BOS",
+    "country": "Netherlands",
+    "league": "Eredivisie (Netherlands)",
+    "league_id": 88,
+    "venue": "Stadion De Vliert",
+    "capacity": 9000
+  },
+  {
+    "id": 6215,
+    "name": "Dender",
+    "code": "DEN",
+    "country": "Belgium",
+    "league": "Pro League (Belgium)",
+    "league_id": 144,
+    "venue": "DENDER Football Complex",
+    "capacity": 6429
+  },
+  {
+    "id": 409,
+    "name": "Dordrecht",
+    "code": "DOR",
+    "country": "Netherlands",
+    "league": "Eredivisie (Netherlands)",
+    "league_id": 88,
+    "venue": "M-Scores Stadion",
+    "capacity": 4235
+  },
+  {
+    "id": 169,
+    "name": "Eintracht Frankfurt",
+    "code": "EIN",
+    "country": "Germany",
+    "league": "Bundesliga (Germany)",
+    "league_id": 78,
+    "venue": "Frankfurt Arena",
+    "capacity": 58000
+  },
+  {
+    "id": 511,
+    "name": "Empoli",
+    "code": "EMP",
+    "country": "Italy",
+    "league": "Serie A (Italy)",
+    "league_id": 135,
+    "venue": "Stadio Carlo Castellani – Computer Gross Arena",
+    "capacity": 16284
+  },
+  {
+    "id": 540,
+    "name": "Espanyol",
+    "code": "ESP",
+    "country": "Spain",
+    "league": "La Liga (Spain)",
+    "league_id": 140,
+    "venue": "Stage Front Stadium",
+    "capacity": 40423
+  },
+  {
+    "id": 230,
+    "name": "Estoril",
+    "code": "EST",
+    "country": "Portugal",
+    "league": "Primeira Liga (Portugal)",
+    "league_id": 94,
+    "venue": "Estádio António Coimbra da Mota",
+    "capacity": 8015
+  },
+  {
+    "id": 15130,
+    "name": "Estrela",
+    "code": "EST",
+    "country": "Portugal",
+    "league": "Primeira Liga (Portugal)",
+    "league_id": 94,
+    "venue": "Campo Municipal dos Prazeres",
+    "capacity": 800
+  },
+  {
+    "id": 45,
+    "name": "Everton",
+    "code": "EVE",
+    "country": "England",
+    "league": "Premier League (England)",
+    "league_id": 39,
+    "venue": "Hill Dickinson Stadium",
+    "capacity": 52888
+  },
+  {
+    "id": 3588,
+    "name": "Eyüpspor",
+    "code": "EYU",
+    "country": "Turkey",
+    "league": "Süper Lig (Turkey)",
+    "league_id": 203,
+    "venue": "Recep Tayyip Erdoğan Stadyumu",
+    "capacity": 14234
+  },
+  {
+    "id": 170,
+    "name": "FC Augsburg",
+    "code": "AUG",
+    "country": "Germany",
+    "league": "Bundesliga (Germany)",
+    "league_id": 78,
+    "venue": "WWK Arena",
+    "capacity": 30662
+  },
+  {
+    "id": 400,
+    "name": "FC Copenhagen",
+    "code": "COP",
+    "country": "Denmark",
+    "league": "Superliga (Denmark)",
+    "league_id": 119,
+    "venue": "Parken",
+    "capacity": 38065
+  },
+  {
+    "id": 397,
+    "name": "FC Midtjylland",
+    "code": "MID",
+    "country": "Denmark",
+    "league": "Superliga (Denmark)",
+    "league_id": 119,
+    "venue": "MCH Arena",
+    "capacity": 12152
+  },
+  {
+    "id": 398,
+    "name": "FC Nordsjaelland",
+    "code": "NOR",
+    "country": "Denmark",
+    "league": "Superliga (Denmark)",
+    "league_id": 119,
+    "venue": "Right to Dream Park",
+    "capacity": 10300
+  },
+  {
+    "id": 212,
+    "name": "FC Porto",
+    "code": "POR",
+    "country": "Portugal",
+    "league": "Primeira Liga (Portugal)",
+    "league_id": 94,
+    "venue": "Estádio Do Dragão",
+    "capacity": 50399
+  },
+  {
+    "id": 186,
+    "name": "FC St. Pauli",
+    "code": "PAU",
+    "country": "Germany",
+    "league": "Bundesliga (Germany)",
+    "league_id": 78,
+    "venue": "Millerntor-Stadion",
+    "capacity": 29564
+  },
+  {
+    "id": 164,
+    "name": "FSV Mainz 05",
+    "code": "MAI",
+    "country": "Germany",
+    "league": "Bundesliga (Germany)",
+    "league_id": 78,
+    "venue": "MEWA ARENA",
+    "capacity": 34034
+  },
+  {
+    "id": 242,
+    "name": "Famalicao",
+    "code": "FAM",
+    "country": "Portugal",
+    "league": "Primeira Liga (Portugal)",
+    "league_id": 94,
+    "venue": "Estádio Municipal 22 de Junho",
+    "capacity": 8000
+  },
+  {
+    "id": 231,
+    "name": "Farense",
+    "code": "FAR",
+    "country": "Portugal",
+    "league": "Primeira Liga (Portugal)",
+    "league_id": 94,
+    "venue": "Estádio de São Lúis",
+    "capacity": 12000
+  },
+  {
+    "id": 611,
+    "name": "Fenerbahçe",
+    "code": "FEN",
+    "country": "Turkey",
+    "league": "Süper Lig (Turkey)",
+    "league_id": 203,
+    "venue": "Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu Spor Kompleksi",
+    "capacity": 47834
+  },
+  {
+    "id": 209,
+    "name": "Feyenoord",
+    "code": "FEY",
+    "country": "Netherlands",
+    "league": "Eredivisie (Netherlands)",
+    "league_id": 88,
+    "venue": "Stadion Feijenoord",
+    "capacity": 51117
+  },
+  {
+    "id": 502,
+    "name": "Fiorentina",
+    "code": "FIO",
+    "country": "Italy",
+    "league": "Serie A (Italy)",
+    "league_id": 135,
+    "venue": "Stadio Artemio Franchi",
+    "capacity": 43147
+  },
+  {
+    "id": 205,
+    "name": "Fortuna Sittard",
+    "code": "SIT",
+    "country": "Netherlands",
+    "league": "Eredivisie (Netherlands)",
+    "league_id": 88,
+    "venue": "Fortuna Sittard Stadion",
+    "capacity": 12500
+  },
+  {
+    "id": 36,
+    "name": "Fulham",
+    "code": "FUL",
+    "country": "England",
+    "league": "Premier League (England)",
+    "league_id": 39,
+    "venue": "Craven Cottage",
+    "capacity": 29589
+  },
+  {
+    "id": 762,
+    "name": "GIL Vicente",
+    "code": "VIC",
+    "country": "Portugal",
+    "league": "Primeira Liga (Portugal)",
+    "league_id": 94,
+    "venue": "Estádio Cidade de Barcelos",
+    "capacity": 12046
+  },
+  {
+    "id": 410,
+    "name": "GO Ahead Eagles",
+    "code": "EAG",
+    "country": "Netherlands",
+    "league": "Eredivisie (Netherlands)",
+    "league_id": 88,
+    "venue": "De Adelaarshorst",
+    "capacity": 10400
+  },
+  {
+    "id": 645,
+    "name": "Galatasaray",
+    "code": "GAL",
+    "country": "Turkey",
+    "league": "Süper Lig (Turkey)",
+    "league_id": 203,
+    "venue": "RAMS Park",
+    "capacity": 53798
+  },
+  {
+    "id": 3573,
+    "name": "Gaziantep FK",
+    "code": "GAZ",
+    "country": "Turkey",
+    "league": "Süper Lig (Turkey)",
+    "league_id": 203,
+    "venue": "Gaziantep Stadyumu",
+    "capacity": 35558
+  },
+  {
+    "id": 742,
+    "name": "Genk",
+    "code": "GEN",
+    "country": "Belgium",
+    "league": "Pro League (Belgium)",
+    "league_id": 144,
+    "venue": "Cegeka Arena",
+    "capacity": 24956
+  },
+  {
+    "id": 495,
+    "name": "Genoa",
+    "code": "GEN",
+    "country": "Italy",
+    "league": "Serie A (Italy)",
+    "league_id": 135,
+    "venue": "Stadio Comunale Luigi Ferraris",
+    "capacity": 36703
+  },
+  {
+    "id": 631,
+    "name": "Gent",
+    "code": "GEN",
+    "country": "Belgium",
+    "league": "Pro League (Belgium)",
+    "league_id": 144,
+    "venue": "Planet Group Arena",
+    "capacity": 20185
+  },
+  {
+    "id": 546,
+    "name": "Getafe",
+    "code": "GET",
+    "country": "Spain",
+    "league": "La Liga (Spain)",
+    "league_id": 140,
+    "venue": "Estadio Coliseum",
+    "capacity": 17393
+  },
+  {
+    "id": 547,
+    "name": "Girona",
+    "code": "GIR",
+    "country": "Spain",
+    "league": "La Liga (Spain)",
+    "league_id": 140,
+    "venue": "Estadi Municipal de Montilivi",
+    "capacity": 14500
+  },
+  {
+    "id": 202,
+    "name": "Groningen",
+    "code": "GRO",
+    "country": "Netherlands",
+    "league": "Eredivisie (Netherlands)",
+    "league_id": 88,
+    "venue": "Euroborg",
+    "capacity": 22579
+  },
+  {
+    "id": 224,
+    "name": "Guimaraes",
+    "code": "GUI",
+    "country": "Portugal",
+    "league": "Primeira Liga (Portugal)",
+    "league_id": 94,
+    "venue": "Estádio Dom Afonso Henriques",
+    "capacity": 30165
+  },
+  {
+    "id": 994,
+    "name": "Göztepe",
+    "code": "GOZ",
+    "country": "Turkey",
+    "league": "Süper Lig (Turkey)",
+    "league_id": 203,
+    "venue": "Gürsel Aksel Stadyumu",
+    "capacity": 30035
+  },
+  {
+    "id": 3575,
+    "name": "Hatayspor",
+    "code": "HAT",
+    "country": "Turkey",
+    "league": "Süper Lig (Turkey)",
+    "league_id": 203,
+    "venue": "Mersin Stadyumu",
+    "capacity": 25534
+  },
+  {
+    "id": 210,
+    "name": "Heerenveen",
+    "code": "HEE",
+    "country": "Netherlands",
+    "league": "Eredivisie (Netherlands)",
+    "league_id": 88,
+    "venue": "Abe Lenstra Stadion",
+    "capacity": 27224
+  },
+  {
+    "id": 504,
+    "name": "Hellas Verona",
+    "code": "VER",
+    "country": "Italy",
+    "league": "Serie A (Italy)",
+    "league_id": 135,
+    "venue": "Stadio Marc'Antonio Bentegodi",
+    "capacity": 39211
+  },
+  {
+    "id": 206,
+    "name": "Heracles",
+    "code": "HER",
+    "country": "Netherlands",
+    "league": "Eredivisie (Netherlands)",
+    "league_id": 88,
+    "venue": "Erve Asito",
+    "capacity": 13500
+  },
+  {
+    "id": 191,
+    "name": "Holstein Kiel",
+    "code": "HOL",
+    "country": "Germany",
+    "league": "Bundesliga (Germany)",
+    "league_id": 78,
+    "venue": "Holstein-Stadion",
+    "capacity": 15034
+  },
+  {
+    "id": 505,
+    "name": "Inter",
+    "code": "INT",
+    "country": "Italy",
+    "league": "Serie A (Italy)",
+    "league_id": 135,
+    "venue": "Stadio Giuseppe Meazza",
+    "capacity": 80018
+  },
+  {
+    "id": 57,
+    "name": "Ipswich",
+    "code": "IPS",
+    "country": "England",
+    "league": "Premier League (England)",
+    "league_id": 39,
+    "venue": "Portman Road",
+    "capacity": 30311
+  },
+  {
+    "id": 496,
+    "name": "Juventus",
+    "code": "JUV",
+    "country": "Italy",
+    "league": "Serie A (Italy)",
+    "league_id": 135,
+    "venue": "Allianz Stadium",
+    "capacity": 45666
+  },
+  {
+    "id": 266,
+    "name": "KV Mechelen",
+    "code": "MEC",
+    "country": "Belgium",
+    "league": "Pro League (Belgium)",
+    "league_id": 144,
+    "venue": "AFAS Stadion",
+    "capacity": 16715
+  },
+  {
+    "id": 261,
+    "name": "KVC Westerlo",
+    "code": "WES",
+    "country": "Belgium",
+    "league": "Pro League (Belgium)",
+    "league_id": 144,
+    "venue": "Het Kuipje",
+    "capacity": 8035
+  },
+  {
+    "id": 1004,
+    "name": "Kasımpaşa",
+    "code": "KAS",
+    "country": "Turkey",
+    "league": "Süper Lig (Turkey)",
+    "league_id": 203,
+    "venue": "Recep Tayyip Erdoğan Stadyumu",
+    "capacity": 14234
+  },
+  {
+    "id": 1001,
+    "name": "Kayserispor",
+    "code": "KAY",
+    "country": "Turkey",
+    "league": "Süper Lig (Turkey)",
+    "league_id": 203,
+    "venue": "RHG Enertürk Enerji Stadyumu",
+    "capacity": 32864
+  },
+  {
+    "id": 607,
+    "name": "Konyaspor",
+    "code": "KON",
+    "country": "Turkey",
+    "league": "Süper Lig (Turkey)",
+    "league_id": 203,
+    "venue": "Medaş Konya Büyükşehir Stadyumu",
+    "capacity": 42276
+  },
+  {
+    "id": 734,
+    "name": "Kortrijk",
+    "code": "KOR",
+    "country": "Belgium",
+    "league": "Pro League (Belgium)",
+    "league_id": 144,
+    "venue": "Guldensporenstadion",
+    "capacity": 9399
+  },
+  {
+    "id": 534,
+    "name": "Las Palmas",
+    "code": "PAL",
+    "country": "Spain",
+    "league": "La Liga (Spain)",
+    "league_id": 140,
+    "venue": "Estadio de Gran Canaria",
+    "capacity": 32392
+  },
+  {
+    "id": 487,
+    "name": "Lazio",
+    "code": "LAZ",
+    "country": "Italy",
+    "league": "Serie A (Italy)",
+    "league_id": 135,
+    "venue": "Stadio Olimpico",
+    "capacity": 68530
+  },
+  {
+    "id": 111,
+    "name": "Le Havre",
+    "code": "HAV",
+    "country": "France",
+    "league": "Ligue 1 (France)",
+    "league_id": 61,
+    "venue": "Stade Océane",
+    "capacity": 25178
+  },
+  {
+    "id": 867,
+    "name": "Lecce",
+    "code": "LEC",
+    "country": "Italy",
+    "league": "Serie A (Italy)",
+    "league_id": 135,
+    "venue": "Stadio Comunale Via del Mare",
+    "capacity": 33876
+  },
+  {
+    "id": 537,
+    "name": "Leganes",
+    "code": "LEG",
+    "country": "Spain",
+    "league": "La Liga (Spain)",
+    "league_id": 140,
+    "venue": "Estadio Municipal de Butarque",
+    "capacity": 12450
+  },
+  {
+    "id": 46,
+    "name": "Leicester",
+    "code": "LEI",
+    "country": "England",
+    "league": "Premier League (England)",
+    "league_id": 39,
+    "venue": "King Power Stadium",
+    "capacity": 34310
+  },
+  {
+    "id": 116,
+    "name": "Lens",
+    "code": "LEN",
+    "country": "France",
+    "league": "Ligue 1 (France)",
+    "league_id": 61,
+    "venue": "Stade Bollaert-Delelis",
+    "capacity": 41233
+  },
+  {
+    "id": 79,
+    "name": "Lille",
+    "code": "LIL",
+    "country": "France",
+    "league": "Ligue 1 (France)",
+    "league_id": 61,
+    "venue": "Decathlon Arena – Stade Pierre-Mauroy",
+    "capacity": 50083
+  },
+  {
+    "id": 40,
+    "name": "Liverpool",
+    "code": "LIV",
+    "country": "England",
+    "league": "Premier League (England)",
+    "league_id": 39,
+    "venue": "Anfield",
+    "capacity": 61276
+  },
+  {
+    "id": 625,
+    "name": "Lyngby",
+    "code": "LYN",
+    "country": "Denmark",
+    "league": "Superliga (Denmark)",
+    "league_id": 119,
+    "venue": "Lyngby Stadion",
+    "capacity": 10100
+  },
+  {
+    "id": 80,
+    "name": "Lyon",
+    "code": "LYO",
+    "country": "France",
+    "league": "Ligue 1 (France)",
+    "league_id": 61,
+    "venue": "Groupama Stadium",
+    "capacity": 61556
+  },
+  {
+    "id": 798,
+    "name": "Mallorca",
+    "code": "MAL",
+    "country": "Spain",
+    "league": "La Liga (Spain)",
+    "league_id": 140,
+    "venue": "Estadi Mallorca Son Moix",
+    "capacity": 23142
+  },
+  {
+    "id": 50,
+    "name": "Manchester City",
+    "code": "MCI",
+    "country": "England",
+    "league": "Premier League (England)",
+    "league_id": 39,
+    "venue": "Etihad Stadium",
+    "capacity": 55097
+  },
+  {
+    "id": 33,
+    "name": "Manchester United",
+    "code": "MUN",
+    "country": "England",
+    "league": "Premier League (England)",
+    "league_id": 39,
+    "venue": "Old Trafford",
+    "capacity": 76212
+  },
+  {
+    "id": 81,
+    "name": "Marseille",
+    "code": "MAR",
+    "country": "France",
+    "league": "Ligue 1 (France)",
+    "league_id": 61,
+    "venue": "Stade Orange Vélodrome",
+    "capacity": 67394
+  },
+  {
+    "id": 112,
+    "name": "Metz",
+    "code": "MET",
+    "country": "France",
+    "league": "Ligue 1 (France)",
+    "league_id": 61,
+    "venue": "Stade Saint-Symphorien",
+    "capacity": 30000
+  },
+  {
+    "id": 91,
+    "name": "Monaco",
+    "code": "MON",
+    "country": "France",
+    "league": "Ligue 1 (France)",
+    "league_id": 61,
+    "venue": "Stade Louis-II",
+    "capacity": 18523
+  },
+  {
+    "id": 82,
+    "name": "Montpellier",
+    "code": "MON",
+    "country": "France",
+    "league": "Ligue 1 (France)",
+    "league_id": 61,
+    "venue": "Stade de la Mosson-Mondial 98",
+    "capacity": 32939
+  },
+  {
+    "id": 1579,
+    "name": "Monza",
+    "code": "MON",
+    "country": "Italy",
+    "league": "Serie A (Italy)",
+    "league_id": 135,
+    "venue": "U-Power Stadium",
+    "capacity": 18568
+  },
+  {
+    "id": 215,
+    "name": "Moreirense",
+    "code": "MOR",
+    "country": "Portugal",
+    "league": "Primeira Liga (Portugal)",
+    "league_id": 94,
+    "venue": "Parque Desportivo Comendador Joaquim de Almeida Freitas",
+    "capacity": 13000
+  },
+  {
+    "id": 203,
+    "name": "NAC Breda",
+    "code": "BRE",
+    "country": "Netherlands",
+    "league": "Eredivisie (Netherlands)",
+    "league_id": 88,
+    "venue": "Rat Verlegh Stadion",
+    "capacity": 19000
+  },
+  {
+    "id": 413,
+    "name": "NEC Nijmegen",
+    "code": "NIJ",
+    "country": "Netherlands",
+    "league": "Eredivisie (Netherlands)",
+    "league_id": 88,
+    "venue": "Goffertstadion",
+    "capacity": 12540
+  },
+  {
+    "id": 225,
+    "name": "Nacional",
+    "code": "NAC",
+    "country": "Portugal",
+    "league": "Primeira Liga (Portugal)",
+    "league_id": 94,
+    "venue": "Estádio da Madeira",
+    "capacity": 5200
+  },
+  {
+    "id": 83,
+    "name": "Nantes",
+    "code": "NAN",
+    "country": "France",
+    "league": "Ligue 1 (France)",
+    "league_id": 61,
+    "venue": "Stade de la Beaujoire - Louis Fonteneau",
+    "capacity": 38285
+  },
+  {
+    "id": 492,
+    "name": "Napoli",
+    "code": "NAP",
+    "country": "Italy",
+    "league": "Serie A (Italy)",
+    "league_id": 135,
+    "venue": "Stadio Diego Armando Maradona",
+    "capacity": 60240
+  },
+  {
+    "id": 34,
+    "name": "Newcastle",
+    "code": "NEW",
+    "country": "England",
+    "league": "Premier League (England)",
+    "league_id": 39,
+    "venue": "St. James' Park",
+    "capacity": 52758
+  },
+  {
+    "id": 84,
+    "name": "Nice",
+    "code": "NIC",
+    "country": "France",
+    "league": "Ligue 1 (France)",
+    "league_id": 61,
+    "venue": "Allianz Riviera",
+    "capacity": 35624
+  },
+  {
+    "id": 65,
+    "name": "Nottingham Forest",
+    "code": "NOT",
+    "country": "England",
+    "league": "Premier League (England)",
+    "league_id": 39,
+    "venue": "The City Ground",
+    "capacity": 30576
+  },
+  {
+    "id": 260,
+    "name": "OH Leuven",
+    "code": "LEU",
+    "country": "Belgium",
+    "league": "Pro League (Belgium)",
+    "league_id": 144,
+    "venue": "King Power at Den Dreef Stadion",
+    "capacity": 12500
+  },
+  {
+    "id": 727,
+    "name": "Osasuna",
+    "code": "OSA",
+    "country": "Spain",
+    "league": "La Liga (Spain)",
+    "league_id": 140,
+    "venue": "Estadio El Sadar",
+    "capacity": 23576
+  },
+  {
+    "id": 193,
+    "name": "PEC Zwolle",
+    "code": "ZWO",
+    "country": "Netherlands",
+    "league": "Eredivisie (Netherlands)",
+    "league_id": 88,
+    "venue": "MAC³PARK Stadion",
+    "capacity": 14000
+  },
+  {
+    "id": 197,
+    "name": "PSV Eindhoven",
+    "code": "PSV",
+    "country": "Netherlands",
+    "league": "Eredivisie (Netherlands)",
+    "league_id": 88,
+    "venue": "Philips Stadion",
+    "capacity": 36500
+  },
+  {
+    "id": 85,
+    "name": "Paris Saint Germain",
+    "code": "PSG",
+    "country": "France",
+    "league": "Ligue 1 (France)",
+    "league_id": 61,
+    "venue": "Parc des Princes",
+    "capacity": 47929
+  },
+  {
+    "id": 523,
+    "name": "Parma",
+    "code": "PAR",
+    "country": "Italy",
+    "league": "Serie A (Italy)",
+    "league_id": 135,
+    "venue": "Stadio Ennio Tardini",
+    "capacity": 22885
+  },
+  {
+    "id": 6222,
+    "name": "Patro Eisden",
+    "code": "PAT",
+    "country": "Belgium",
+    "league": "Pro League (Belgium)",
+    "league_id": 144,
+    "venue": "Patrostadion",
+    "capacity": 6490
+  },
+  {
+    "id": 173,
+    "name": "RB Leipzig",
+    "code": "LEI",
+    "country": "Germany",
+    "league": "Bundesliga (Germany)",
+    "league_id": 78,
+    "venue": "Leipzig Stadium",
+    "capacity": 47069
+  },
+  {
+    "id": 401,
+    "name": "Randers FC",
+    "code": "RAN",
+    "country": "Denmark",
+    "league": "Superliga (Denmark)",
+    "league_id": 119,
+    "venue": "Cepheus Park Randers",
+    "capacity": 12000
+  },
+  {
+    "id": 728,
+    "name": "Rayo Vallecano",
+    "code": "RAY",
+    "country": "Spain",
+    "league": "La Liga (Spain)",
+    "league_id": 140,
+    "venue": "Estadio de Vallecas",
+    "capacity": 15500
+  },
+  {
+    "id": 543,
+    "name": "Real Betis",
+    "code": "BET",
+    "country": "Spain",
+    "league": "La Liga (Spain)",
+    "league_id": 140,
+    "venue": "Estadio Benito Villamarín",
+    "capacity": 60721
+  },
+  {
+    "id": 541,
+    "name": "Real Madrid",
+    "code": "REA",
+    "country": "Spain",
+    "league": "La Liga (Spain)",
+    "league_id": 140,
+    "venue": "Estadio Santiago Bernabéu",
+    "capacity": 85454
+  },
+  {
+    "id": 548,
+    "name": "Real Sociedad",
+    "code": "RSO",
+    "country": "Spain",
+    "league": "La Liga (Spain)",
+    "league_id": 140,
+    "venue": "Reale Arena",
+    "capacity": 40000
+  },
+  {
+    "id": 93,
+    "name": "Reims",
+    "code": "REI",
+    "country": "France",
+    "league": "Ligue 1 (France)",
+    "league_id": 61,
+    "venue": "Stade Auguste-Delaune",
+    "capacity": 21684
+  },
+  {
+    "id": 94,
+    "name": "Rennes",
+    "code": "REN",
+    "country": "France",
+    "league": "Ligue 1 (France)",
+    "league_id": 61,
+    "venue": "Roazhon Park",
+    "capacity": 31127
+  },
+  {
+    "id": 226,
+    "name": "Rio Ave",
+    "code": "RIO",
+    "country": "Portugal",
+    "league": "Primeira Liga (Portugal)",
+    "league_id": 94,
+    "venue": "Estádio do Rio Ave Futebol Clube",
+    "capacity": 12815
+  },
+  {
+    "id": 1007,
+    "name": "Rizespor",
+    "code": "RIZ",
+    "country": "Turkey",
+    "league": "Süper Lig (Turkey)",
+    "league_id": 203,
+    "venue": "Çaykur Didi Stadyumu",
+    "capacity": 15558
+  },
+  {
+    "id": 217,
+    "name": "SC Braga",
+    "code": "BRA",
+    "country": "Portugal",
+    "league": "Primeira Liga (Portugal)",
+    "league_id": 94,
+    "venue": "Estádio Municipal de Braga",
+    "capacity": 30286
+  },
+  {
+    "id": 160,
+    "name": "SC Freiburg",
+    "code": "FRE",
+    "country": "Germany",
+    "league": "Bundesliga (Germany)",
+    "league_id": 78,
+    "venue": "Europa-Park Stadion",
+    "capacity": 34700
+  },
+  {
+    "id": 1660,
+    "name": "SV Elversberg",
+    "code": "ELV",
+    "country": "Germany",
+    "league": "Bundesliga (Germany)",
+    "league_id": 78,
+    "venue": "URSAPHARM-Arena an der Kaiserlinde",
+    "capacity": 11150
+  },
+  {
+    "id": 1063,
+    "name": "Saint Etienne",
+    "code": "ETI",
+    "country": "France",
+    "league": "Ligue 1 (France)",
+    "league_id": 61,
+    "venue": "Stade Geoffroy-Guichard",
+    "capacity": 41965
+  },
+  {
+    "id": 3603,
+    "name": "Samsunspor",
+    "code": "SAM",
+    "country": "Turkey",
+    "league": "Süper Lig (Turkey)",
+    "league_id": 203,
+    "venue": "Samsun Yeni 19 Mayıs Stadyumu",
+    "capacity": 34658
+  },
+  {
+    "id": 227,
+    "name": "Santa Clara",
+    "code": "SAN",
+    "country": "Portugal",
+    "league": "Primeira Liga (Portugal)",
+    "league_id": 94,
+    "venue": "Estádio de São Miguel",
+    "capacity": 13277
+  },
+  {
+    "id": 536,
+    "name": "Sevilla",
+    "code": "SEV",
+    "country": "Spain",
+    "league": "La Liga (Spain)",
+    "league_id": 140,
+    "venue": "Estadio Ramón Sánchez Pizjuán",
+    "capacity": 48649
+  },
+  {
+    "id": 2073,
+    "name": "Silkeborg",
+    "code": "SIL",
+    "country": "Denmark",
+    "league": "Superliga (Denmark)",
+    "league_id": 119,
+    "venue": "JYSK park",
+    "capacity": 10000
+  },
+  {
+    "id": 1002,
+    "name": "Sivasspor",
+    "code": "SIV",
+    "country": "Turkey",
+    "league": "Süper Lig (Turkey)",
+    "league_id": 203,
+    "venue": "BG Group 4 Eylül Stadyumu",
+    "capacity": 27532
+  },
+  {
+    "id": 396,
+    "name": "Sonderjyske",
+    "code": "SON",
+    "country": "Denmark",
+    "league": "Superliga (Denmark)",
+    "league_id": 119,
+    "venue": "Sydbank Park",
+    "capacity": 10000
+  },
+  {
+    "id": 41,
+    "name": "Southampton",
+    "code": "SOU",
+    "country": "England",
+    "league": "Premier League (England)",
+    "league_id": 39,
+    "venue": "St. Mary's Stadium",
+    "capacity": 32689
+  },
+  {
+    "id": 426,
+    "name": "Sparta Rotterdam",
+    "code": "SPA",
+    "country": "Netherlands",
+    "league": "Eredivisie (Netherlands)",
+    "league_id": 88,
+    "venue": "Sparta-Stadion Het Kasteel",
+    "capacity": 11026
+  },
+  {
+    "id": 228,
+    "name": "Sporting CP",
+    "code": "SPO",
+    "country": "Portugal",
+    "league": "Primeira Liga (Portugal)",
+    "league_id": 94,
+    "venue": "Estádio José Alvalade",
+    "capacity": 50466
+  },
+  {
+    "id": 735,
+    "name": "St. Truiden",
+    "code": "TRU",
+    "country": "Belgium",
+    "league": "Pro League (Belgium)",
+    "league_id": 144,
+    "venue": "Daio Wasabi Stayen Stadium",
+    "capacity": 14600
+  },
+  {
+    "id": 106,
+    "name": "Stade Brestois 29",
+    "code": "BRE",
+    "country": "France",
+    "league": "Ligue 1 (France)",
+    "league_id": 61,
+    "venue": "Stade Francis-Le Blé",
+    "capacity": 15931
+  },
+  {
+    "id": 733,
+    "name": "Standard Liege",
+    "code": "STA",
+    "country": "Belgium",
+    "league": "Pro League (Belgium)",
+    "league_id": 144,
+    "venue": "Stade Maurice Dufrasne",
+    "capacity": 27670
+  },
+  {
+    "id": 95,
+    "name": "Strasbourg",
+    "code": "STR",
+    "country": "France",
+    "league": "Ligue 1 (France)",
+    "league_id": 61,
+    "venue": "Stade de la Meinau",
+    "capacity": 26109
+  },
+  {
+    "id": 427,
+    "name": "Telstar",
+    "code": "STO",
+    "country": "Netherlands",
+    "league": "Eredivisie (Netherlands)",
+    "league_id": 88,
+    "venue": "711 Stadion",
+    "capacity": 5200
+  },
+  {
+    "id": 503,
+    "name": "Torino",
+    "code": "TOR",
+    "country": "Italy",
+    "league": "Serie A (Italy)",
+    "league_id": 135,
+    "venue": "Stadio Olimpico Grande Torino",
+    "capacity": 27958
+  },
+  {
+    "id": 47,
+    "name": "Tottenham",
+    "code": "TOT",
+    "country": "England",
+    "league": "Premier League (England)",
+    "league_id": 39,
+    "venue": "Tottenham Hotspur Stadium",
+    "capacity": 62850
+  },
+  {
+    "id": 96,
+    "name": "Toulouse",
+    "code": "TOU",
+    "country": "France",
+    "league": "Ligue 1 (France)",
+    "league_id": 61,
+    "venue": "Stadium de Toulouse",
+    "capacity": 33150
+  },
+  {
+    "id": 998,
+    "name": "Trabzonspor",
+    "code": "TRA",
+    "country": "Turkey",
+    "league": "Süper Lig (Turkey)",
+    "league_id": 203,
+    "venue": "Papara Park",
+    "capacity": 41513
+  },
+  {
+    "id": 415,
+    "name": "Twente",
+    "code": "TWE",
+    "country": "Netherlands",
+    "league": "Eredivisie (Netherlands)",
+    "league_id": 88,
+    "venue": "De Grolsch Veste",
+    "capacity": 30205
+  },
+  {
+    "id": 494,
+    "name": "Udinese",
+    "code": "UDI",
+    "country": "Italy",
+    "league": "Serie A (Italy)",
+    "league_id": 135,
+    "venue": "Bluenergy Stadium",
+    "capacity": 25952
+  },
+  {
+    "id": 182,
+    "name": "Union Berlin",
+    "code": "UNI",
+    "country": "Germany",
+    "league": "Bundesliga (Germany)",
+    "league_id": 78,
+    "venue": "Stadion An der Alten Försterei",
+    "capacity": 22467
+  },
+  {
+    "id": 1393,
+    "name": "Union St. Gilloise",
+    "code": "GIL",
+    "country": "Belgium",
+    "league": "Pro League (Belgium)",
+    "league_id": 144,
+    "venue": "Stade Joseph Mariën",
+    "capacity": 9400
+  },
+  {
+    "id": 207,
+    "name": "Utrecht",
+    "code": "UTR",
+    "country": "Netherlands",
+    "league": "Eredivisie (Netherlands)",
+    "league_id": 88,
+    "venue": "Stadion Galgenwaard",
+    "capacity": 24426
+  },
+  {
+    "id": 532,
+    "name": "Valencia",
+    "code": "VAL",
+    "country": "Spain",
+    "league": "La Liga (Spain)",
+    "league_id": 140,
+    "venue": "Estadio de Mestalla",
+    "capacity": 55000
+  },
+  {
+    "id": 720,
+    "name": "Valladolid",
+    "code": "VAL",
+    "country": "Spain",
+    "league": "La Liga (Spain)",
+    "league_id": 140,
+    "venue": "Estadio Municipal José Zorrilla",
+    "capacity": 26512
+  },
+  {
+    "id": 395,
+    "name": "Vejle",
+    "code": "VEJ",
+    "country": "Denmark",
+    "league": "Superliga (Denmark)",
+    "league_id": 119,
+    "venue": "Vejle Stadion",
+    "capacity": 10418
+  },
+  {
+    "id": 517,
+    "name": "Venezia",
+    "code": "VEN",
+    "country": "Italy",
+    "league": "Serie A (Italy)",
+    "league_id": 135,
+    "venue": "Stadio Pierluigi Penzo",
+    "capacity": 11150
+  },
+  {
+    "id": 172,
+    "name": "VfB Stuttgart",
+    "code": "STU",
+    "country": "Germany",
+    "league": "Bundesliga (Germany)",
+    "league_id": 78,
+    "venue": "Stuttgart Arena",
+    "capacity": 60469
+  },
+  {
+    "id": 176,
+    "name": "VfL Bochum",
+    "code": "BOC",
+    "country": "Germany",
+    "league": "Bundesliga (Germany)",
+    "league_id": 78,
+    "venue": "Vonovia Ruhrstadion",
+    "capacity": 27599
+  },
+  {
+    "id": 161,
+    "name": "VfL Wolfsburg",
+    "code": "WOL",
+    "country": "Germany",
+    "league": "Bundesliga (Germany)",
+    "league_id": 78,
+    "venue": "Volkswagen Arena",
+    "capacity": 30000
+  },
+  {
+    "id": 2070,
+    "name": "Viborg",
+    "code": "VIB",
+    "country": "Denmark",
+    "league": "Superliga (Denmark)",
+    "league_id": 119,
+    "venue": "Energi Viborg Arena",
+    "capacity": 9566
+  },
+  {
+    "id": 533,
+    "name": "Villarreal",
+    "code": "VIL",
+    "country": "Spain",
+    "league": "La Liga (Spain)",
+    "league_id": 140,
+    "venue": "Estadio de la Cerámica",
+    "capacity": 24500
+  },
+  {
+    "id": 810,
+    "name": "Vizela",
+    "code": "VIZ",
+    "country": "Portugal",
+    "league": "Primeira Liga (Portugal)",
+    "league_id": 94,
+    "venue": "Estádio Do Vizela",
+    "capacity": 6565
+  },
+  {
+    "id": 417,
+    "name": "Waalwijk",
+    "code": "WAA",
+    "country": "Netherlands",
+    "league": "Eredivisie (Netherlands)",
+    "league_id": 88,
+    "venue": "Mandemakers Stadion",
+    "capacity": 7508
+  },
+  {
+    "id": 162,
+    "name": "Werder Bremen",
+    "code": "WER",
+    "country": "Germany",
+    "league": "Bundesliga (Germany)",
+    "league_id": 78,
+    "venue": "wohninvest WESERSTADION",
+    "capacity": 42358
+  },
+  {
+    "id": 48,
+    "name": "West Ham",
+    "code": "WES",
+    "country": "England",
+    "league": "Premier League (England)",
+    "league_id": 39,
+    "venue": "London Stadium",
+    "capacity": 64472
+  },
+  {
+    "id": 195,
+    "name": "Willem II",
+    "code": "WIL",
+    "country": "Netherlands",
+    "league": "Eredivisie (Netherlands)",
+    "league_id": 88,
+    "venue": "Koning Willem II Stadion",
+    "capacity": 14700
+  },
+  {
+    "id": 39,
+    "name": "Wolves",
+    "code": "WOL",
+    "country": "England",
+    "league": "Premier League (England)",
+    "league_id": 39,
+    "venue": "Molineux Stadium",
+    "capacity": 34624
+  }
+]
